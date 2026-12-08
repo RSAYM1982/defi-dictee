@@ -1,0 +1,1338 @@
+[
+  {
+    "id": "m01",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Graphies complexes",
+    "text": "accueil",
+    "hint": "Pense au son [œj] après le c.",
+    "rules": [
+      {
+        "target": "accueil",
+        "note": "Après c, le son [œj] s’écrit ueil pour conserver le son [k]."
+      }
+    ]
+  },
+  {
+    "id": "m02",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Graphies complexes",
+    "text": "écureuil",
+    "hint": "Écoute la dernière syllabe.",
+    "rules": [
+      {
+        "target": "écureuil",
+        "note": "Le mot commence par é et se termine par euil."
+      }
+    ]
+  },
+  {
+    "id": "m03",
+    "level": 1,
+    "grades": [
+      6
+    ],
+    "category": "Graphies complexes",
+    "text": "chrysanthème",
+    "hint": "Attention aux lettres qui ne se prononcent pas comme d’habitude.",
+    "rules": [
+      {
+        "target": "chrysanthème",
+        "note": "On écrit chry-, puis -santhème : y, h après t et è."
+      }
+    ]
+  },
+  {
+    "id": "m04",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Graphies complexes",
+    "text": "orchestre",
+    "hint": "Le son [k] a une graphie particulière ici.",
+    "rules": [
+      {
+        "target": "orchestre",
+        "note": "Dans orchestre, ch se prononce [k]."
+      }
+    ]
+  },
+  {
+    "id": "m05",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Graphies complexes",
+    "text": "bibliothèque",
+    "hint": "Repère le son [t] et le son [k] dans la fin du mot.",
+    "rules": [
+      {
+        "target": "bibliothèque",
+        "note": "La fin s’écrit -thèque : th, è et qu."
+      }
+    ]
+  },
+  {
+    "id": "m06",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "aujourd’hui",
+    "hint": "Ce mot contient un signe entre deux parties.",
+    "rules": [
+      {
+        "target": "aujourd’hui",
+        "note": "Aujourd’hui contient une apostrophe entre d et hui."
+      }
+    ]
+  },
+  {
+    "id": "m07",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "néanmoins",
+    "hint": "Pense à l’accent initial et à la lettre finale.",
+    "rules": [
+      {
+        "target": "néanmoins",
+        "note": "Néanmoins prend un é et se termine par un s muet."
+      }
+    ]
+  },
+  {
+    "id": "m08",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "parmi",
+    "hint": "La fin du mot ne contient pas de marque du pluriel.",
+    "rules": [
+      {
+        "target": "parmi",
+        "note": "Parmi ne prend jamais de s."
+      }
+    ]
+  },
+  {
+    "id": "m09",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "aussitôt",
+    "hint": "Ce mot contient une consonne doublée et un accent.",
+    "rules": [
+      {
+        "target": "aussitôt",
+        "note": "Aussitôt s’écrit en un seul mot, avec ss et ô."
+      }
+    ]
+  },
+  {
+    "id": "m10",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "davantage",
+    "hint": "Il s’agit ici d’un adverbe signifiant « plus ».",
+    "rules": [
+      {
+        "target": "davantage",
+        "note": "Davantage s’écrit en un seul mot, sans apostrophe."
+      }
+    ]
+  },
+  {
+    "id": "m11",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "longtemps",
+    "hint": "Pense aux deux mots qui ont formé cet adverbe.",
+    "rules": [
+      {
+        "target": "longtemps",
+        "note": "Longtemps conserve le g de long, le p et le s de temps."
+      }
+    ]
+  },
+  {
+    "id": "m12",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "volontiers",
+    "hint": "Écoute la fin, puis pense à la lettre muette.",
+    "rules": [
+      {
+        "target": "volontiers",
+        "note": "Volontiers se termine par un s muet."
+      }
+    ]
+  },
+  {
+    "id": "m13",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "malgré",
+    "hint": "Observe mentalement la dernière voyelle.",
+    "rules": [
+      {
+        "target": "malgré",
+        "note": "Malgré se termine par é et ne prend pas de s."
+      }
+    ]
+  },
+  {
+    "id": "m14",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "ailleurs",
+    "hint": "Pense au son [j] et à la finale muette.",
+    "rules": [
+      {
+        "target": "ailleurs",
+        "note": "Ailleurs s’écrit avec ill et un s final."
+      }
+    ]
+  },
+  {
+    "id": "m15",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Lettres muettes",
+    "text": "beaucoup",
+    "hint": "Pense au son [o] et à la consonne finale.",
+    "rules": [
+      {
+        "target": "beaucoup",
+        "note": "Beaucoup contient eau et se termine par p muet."
+      }
+    ]
+  },
+  {
+    "id": "m16",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Lettres muettes",
+    "text": "doigt",
+    "hint": "Deux consonnes finales ne s’entendent pas.",
+    "rules": [
+      {
+        "target": "doigt",
+        "note": "Doigt se termine par gt, comme dans doigté."
+      }
+    ]
+  },
+  {
+    "id": "m17",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Lettres muettes",
+    "text": "brouillard",
+    "hint": "Une consonne finale se retrouve dans un mot de la même famille.",
+    "rules": [
+      {
+        "target": "brouillard",
+        "note": "Brouillard se termine par d, comme dans brouillardeux."
+      }
+    ]
+  },
+  {
+    "id": "m18",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Lettres muettes",
+    "text": "héros",
+    "hint": "Attention au début du mot et à sa finale.",
+    "rules": [
+      {
+        "target": "héros",
+        "note": "Héros prend un h initial, un é et un s même au singulier."
+      }
+    ]
+  },
+  {
+    "id": "m19",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Lettres muettes",
+    "text": "printemps",
+    "hint": "Pense au mot temps.",
+    "rules": [
+      {
+        "target": "printemps",
+        "note": "Printemps conserve le p et le s muets de temps."
+      }
+    ]
+  },
+  {
+    "id": "m20",
+    "level": 1,
+    "grades": [
+      6
+    ],
+    "category": "Doubles consonnes",
+    "text": "apparemment",
+    "hint": "Ce mot dérive de l’adjectif apparent.",
+    "rules": [
+      {
+        "target": "apparemment",
+        "note": "Apparemment s’écrit avec pp et mm ; apparent donne -emment."
+      }
+    ]
+  },
+  {
+    "id": "m21",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Doubles consonnes",
+    "text": "occasion",
+    "hint": "Le son [k] est écrit avec une consonne doublée.",
+    "rules": [
+      {
+        "target": "occasion",
+        "note": "Occasion prend deux c et un seul s."
+      }
+    ]
+  },
+  {
+    "id": "m22",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Doubles consonnes",
+    "text": "adresse",
+    "hint": "Une seule des consonnes est doublée.",
+    "rules": [
+      {
+        "target": "adresse",
+        "note": "Adresse s’écrit avec un seul d et deux s."
+      }
+    ]
+  },
+  {
+    "id": "m23",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Doubles consonnes",
+    "text": "nourriture",
+    "hint": "Pense au verbe nourrir.",
+    "rules": [
+      {
+        "target": "nourriture",
+        "note": "Nourriture garde les deux r de nourrir."
+      }
+    ]
+  },
+  {
+    "id": "m24",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Doubles consonnes",
+    "text": "effort",
+    "hint": "Une consonne est doublée au début.",
+    "rules": [
+      {
+        "target": "effort",
+        "note": "Effort s’écrit avec ff et un t final muet."
+      }
+    ]
+  },
+  {
+    "id": "m25",
+    "level": 1,
+    "grades": [
+      6
+    ],
+    "category": "Doubles consonnes",
+    "text": "professionnel",
+    "hint": "Pense au mot profession, puis à la terminaison.",
+    "rules": [
+      {
+        "target": "professionnel",
+        "note": "Professionnel prend ss et nn."
+      }
+    ]
+  },
+  {
+    "id": "m26",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accents",
+    "text": "forêt",
+    "hint": "La voyelle de la dernière syllabe porte un accent.",
+    "rules": [
+      {
+        "target": "forêt",
+        "note": "Forêt prend un accent circonflexe sur e."
+      }
+    ]
+  },
+  {
+    "id": "m27",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accents",
+    "text": "maïs",
+    "hint": "Les deux voyelles se prononcent séparément.",
+    "rules": [
+      {
+        "target": "maïs",
+        "note": "Le tréma sur i indique que a et i se prononcent séparément."
+      }
+    ]
+  },
+  {
+    "id": "m28",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accents",
+    "text": "naïf",
+    "hint": "Les deux voyelles ne forment pas un seul son.",
+    "rules": [
+      {
+        "target": "naïf",
+        "note": "Naïf prend un tréma sur i."
+      }
+    ]
+  },
+  {
+    "id": "m29",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Homophones",
+    "text": "où",
+    "hint": "Il s’agit du mot interrogatif de lieu.",
+    "rules": [
+      {
+        "target": "où",
+        "note": "Où indique un lieu ou un moment et prend un accent grave."
+      }
+    ],
+    "audio": "Dans la question : Où habites-tu ? Écris seulement le mot interrogatif de lieu."
+  },
+  {
+    "id": "m30",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Homophones",
+    "text": "sans",
+    "hint": "Il s’agit de la préposition qui marque l’absence.",
+    "rules": [
+      {
+        "target": "sans",
+        "note": "Sans signifie « en l’absence de » et ne se confond pas avec cent ou sang."
+      }
+    ],
+    "audio": "Il sort sans manteau. Écris seulement la préposition qui indique l’absence."
+  },
+  {
+    "id": "m31",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Homophones",
+    "text": "verre",
+    "hint": "Il s’agit du récipient dans lequel on boit.",
+    "rules": [
+      {
+        "target": "verre",
+        "note": "Verre, le récipient, s’écrit avec rr et e final."
+      }
+    ],
+    "audio": "Elle boit un verre d’eau. Écris seulement le nom du récipient."
+  },
+  {
+    "id": "m32",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Graphies complexes",
+    "text": "cœur",
+    "hint": "Deux lettres forment une ligature.",
+    "rules": [
+      {
+        "target": "cœur",
+        "note": "Cœur s’écrit avec la ligature œ."
+      }
+    ]
+  },
+  {
+    "id": "m33",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accents et cédille",
+    "text": "façade",
+    "hint": "Le c doit garder le son [s] devant a.",
+    "rules": [
+      {
+        "target": "façade",
+        "note": "La cédille sous c permet de prononcer [s] devant a."
+      }
+    ]
+  },
+  {
+    "id": "m34",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables",
+    "text": "bientôt",
+    "hint": "Pense à la voyelle accentuée de la dernière syllabe.",
+    "rules": [
+      {
+        "target": "bientôt",
+        "note": "Bientôt s’écrit en un seul mot, avec ô."
+      }
+    ]
+  },
+  {
+    "id": "m35",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Doubles consonnes",
+    "text": "honnête",
+    "hint": "Pense au début muet et à l’accent.",
+    "rules": [
+      {
+        "target": "honnête",
+        "note": "Honnête s’écrit avec h, nn et ê."
+      }
+    ]
+  },
+  {
+    "id": "m36",
+    "level": 1,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Graphies complexes",
+    "text": "exception",
+    "hint": "Écoute le début et la fin du mot.",
+    "rules": [
+      {
+        "target": "exception",
+        "note": "Exception s’écrit ex-c-e-p-tion ; le p se prononce."
+      }
+    ]
+  },
+  {
+    "id": "p01",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accord sujet-verbe",
+    "text": "Les petits oiseaux chantent dans les arbres.",
+    "hint": "Cherche le sujet du verbe et son nombre.",
+    "rules": [
+      {
+        "target": "petits",
+        "note": "L’adjectif s’accorde avec oiseaux, masculin pluriel."
+      },
+      {
+        "target": "oiseaux",
+        "note": "Oiseau prend x au pluriel."
+      },
+      {
+        "target": "chantent",
+        "note": "Le sujet les petits oiseaux est pluriel : terminaison -ent."
+      },
+      {
+        "target": "arbres",
+        "note": "Le déterminant les impose le pluriel."
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Participe passé avec être",
+    "text": "Les enfants sont arrivés à l’heure.",
+    "hint": "Repère l’auxiliaire et le sujet.",
+    "rules": [
+      {
+        "target": "arrivés",
+        "note": "Avec être, le participe passé s’accorde avec les enfants."
+      },
+      {
+        "target": "à",
+        "note": "À est une préposition : elle porte un accent grave."
+      },
+      {
+        "target": "sont",
+        "note": "Sont est le verbe être au présent, à la 3e personne du pluriel."
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Participe passé avec avoir",
+    "text": "Ma sœur a acheté des cahiers neufs.",
+    "hint": "Le complément d’objet direct se trouve-t-il avant ou après le verbe ?",
+    "rules": [
+      {
+        "target": "acheté",
+        "note": "Avec avoir, le participe passé ne s’accorde pas avec le sujet ; ici le COD suit le verbe."
+      },
+      {
+        "target": "cahiers",
+        "note": "Des indique le pluriel."
+      },
+      {
+        "target": "neufs",
+        "note": "Neufs s’accorde avec cahiers."
+      },
+      {
+        "target": "sœur",
+        "note": "Sœur prend la ligature œ."
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Sujet inversé",
+    "text": "Au loin brillent les étoiles.",
+    "hint": "Le sujet se trouve après le verbe.",
+    "rules": [
+      {
+        "target": "brillent",
+        "note": "Le sujet les étoiles est placé après le verbe : -ent."
+      },
+      {
+        "target": "étoiles",
+        "note": "Les indique le pluriel ; le mot débute par é."
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Adjectifs de couleur",
+    "text": "Les filles portent des robes orange.",
+    "hint": "Une couleur qui vient d’un nom de fruit reste généralement invariable.",
+    "rules": [
+      {
+        "target": "portent",
+        "note": "Les filles est un sujet pluriel."
+      },
+      {
+        "target": "robes",
+        "note": "Des indique le pluriel."
+      },
+      {
+        "target": "orange",
+        "note": "Orange, nom de fruit employé comme adjectif de couleur, reste invariable."
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Adjectifs de couleur",
+    "text": "Des fleurs bleues poussent près du mur.",
+    "hint": "Une couleur simple s’accorde généralement avec le nom.",
+    "rules": [
+      {
+        "target": "bleues",
+        "note": "Bleues s’accorde avec fleurs, féminin pluriel."
+      },
+      {
+        "target": "poussent",
+        "note": "Le sujet des fleurs bleues est pluriel."
+      },
+      {
+        "target": "près",
+        "note": "Près prend un accent grave et un s."
+      }
+    ]
+  },
+  {
+    "id": "p07",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Pluriels irréguliers",
+    "text": "Les chevaux traversent les vieux ponts.",
+    "hint": "Observe les noms au pluriel.",
+    "rules": [
+      {
+        "target": "chevaux",
+        "note": "Le pluriel de cheval est chevaux."
+      },
+      {
+        "target": "traversent",
+        "note": "Les chevaux est le sujet pluriel."
+      },
+      {
+        "target": "vieux",
+        "note": "Vieux se termine déjà par x au masculin singulier et pluriel."
+      },
+      {
+        "target": "ponts",
+        "note": "Pont prend s au pluriel."
+      }
+    ]
+  },
+  {
+    "id": "p08",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Pluriels irréguliers",
+    "text": "Ces bijoux sont magnifiques.",
+    "hint": "Certains noms terminés par -ou prennent x au pluriel.",
+    "rules": [
+      {
+        "target": "bijoux",
+        "note": "Bijou fait partie des noms en -ou qui prennent x au pluriel."
+      },
+      {
+        "target": "sont",
+        "note": "Sont est le verbe être au pluriel."
+      },
+      {
+        "target": "magnifiques",
+        "note": "L’adjectif s’accorde avec bijoux."
+      }
+    ]
+  },
+  {
+    "id": "p09",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Homophones",
+    "text": "On entend le vent qui souffle dans la forêt.",
+    "hint": "Distingue le pronom sujet du verbe avoir.",
+    "rules": [
+      {
+        "target": "On",
+        "note": "On est un pronom sujet et non ont, forme du verbe avoir."
+      },
+      {
+        "target": "entend",
+        "note": "Avec on, entendre se conjugue à la 3e personne du singulier."
+      },
+      {
+        "target": "forêt",
+        "note": "Forêt prend un accent circonflexe."
+      }
+    ]
+  },
+  {
+    "id": "p10",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Homophones et accords",
+    "text": "Ils ont rangé leurs affaires avant de partir.",
+    "hint": "Repère l’auxiliaire et le déterminant possessif.",
+    "rules": [
+      {
+        "target": "ont",
+        "note": "Ont est le verbe avoir au présent ; il peut être remplacé par avaient."
+      },
+      {
+        "target": "rangé",
+        "note": "Le COD leurs affaires suit le participe passé employé avec avoir : pas d’accord."
+      },
+      {
+        "target": "leurs",
+        "note": "Le déterminant leurs accompagne le nom pluriel affaires."
+      },
+      {
+        "target": "affaires",
+        "note": "Affaire s’écrit avec ff et prend s ici."
+      }
+    ]
+  },
+  {
+    "id": "p11",
+    "level": 2,
+    "grades": [
+      6
+    ],
+    "category": "Participe passé avec avoir",
+    "text": "Où sont les clés que tu as perdues ?",
+    "hint": "Cherche le COD et sa place par rapport au participe passé.",
+    "rules": [
+      {
+        "target": "Où",
+        "note": "Où interrogatif prend un accent grave."
+      },
+      {
+        "target": "perdues",
+        "note": "Le COD que reprend les clés, féminin pluriel, et précède le participe : perdues."
+      },
+      {
+        "target": "as",
+        "note": "As est avoir à la deuxième personne du singulier."
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "level": 2,
+    "grades": [
+      6
+    ],
+    "category": "Participe passé avec avoir",
+    "text": "Les lettres que nous avons écrites sont prêtes.",
+    "hint": "Identifie ce que nous avons écrit et sa place.",
+    "rules": [
+      {
+        "target": "écrites",
+        "note": "Le COD que reprend les lettres et précède le participe passé : accord au féminin pluriel."
+      },
+      {
+        "target": "prêtes",
+        "note": "Prêtes s’accorde avec lettres, féminin pluriel."
+      },
+      {
+        "target": "sont",
+        "note": "Les lettres est le sujet pluriel."
+      }
+    ]
+  },
+  {
+    "id": "p13",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Sujet inversé",
+    "text": "Sur la branche se posent deux mésanges.",
+    "hint": "Demande-toi qui se pose sur la branche.",
+    "rules": [
+      {
+        "target": "posent",
+        "note": "Le sujet deux mésanges est après le verbe : -ent."
+      },
+      {
+        "target": "mésanges",
+        "note": "Deux impose le pluriel ; mésange prend é."
+      }
+    ]
+  },
+  {
+    "id": "p14",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accords complexes",
+    "text": "Les feuilles sont devenues jaunes et brunes.",
+    "hint": "Repère le sujet, le participe et les adjectifs.",
+    "rules": [
+      {
+        "target": "devenues",
+        "note": "Avec être, le participe passé s’accorde avec feuilles, féminin pluriel."
+      },
+      {
+        "target": "jaunes",
+        "note": "Jaunes s’accorde avec feuilles."
+      },
+      {
+        "target": "brunes",
+        "note": "Brunes s’accorde avec feuilles."
+      }
+    ]
+  },
+  {
+    "id": "p15",
+    "level": 2,
+    "grades": [
+      6
+    ],
+    "category": "Adjectifs de couleur",
+    "text": "Les sacs bleu clair sont rangés près de la porte.",
+    "hint": "Une couleur exprimée par deux mots reste invariable.",
+    "rules": [
+      {
+        "target": "bleu",
+        "note": "L’expression bleu clair reste invariable."
+      },
+      {
+        "target": "clair",
+        "note": "L’expression bleu clair reste invariable."
+      },
+      {
+        "target": "rangés",
+        "note": "Le participe passé employé avec être s’accorde avec sacs."
+      }
+    ]
+  },
+  {
+    "id": "p16",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Mots invariables et accords",
+    "text": "Aussitôt, les élèves ont commencé leur travail.",
+    "hint": "Repère l’adverbe de temps et le complément après le verbe.",
+    "rules": [
+      {
+        "target": "Aussitôt",
+        "note": "Aussitôt prend ss et ô."
+      },
+      {
+        "target": "commencé",
+        "note": "Avec avoir et un COD placé après, le participe reste invariable."
+      },
+      {
+        "target": "leur",
+        "note": "Le déterminant leur accompagne travail au singulier."
+      }
+    ]
+  },
+  {
+    "id": "p17",
+    "level": 2,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Pluriels irréguliers",
+    "text": "Les travaux du jardin avancent malgré la pluie.",
+    "hint": "Pense au pluriel de travail et au sujet du verbe.",
+    "rules": [
+      {
+        "target": "travaux",
+        "note": "Travail a pour pluriel travaux."
+      },
+      {
+        "target": "avancent",
+        "note": "Les travaux est le sujet pluriel."
+      },
+      {
+        "target": "malgré",
+        "note": "Malgré est invariable et prend é."
+      }
+    ]
+  },
+  {
+    "id": "p18",
+    "level": 2,
+    "grades": [
+      6
+    ],
+    "category": "Accords complexes",
+    "text": "Elle s’est levée de bonne heure pour observer les oiseaux.",
+    "hint": "Repère le sujet et le verbe pronominal.",
+    "rules": [
+      {
+        "target": "s’est",
+        "note": "S’est accompagne le verbe pronominal se lever."
+      },
+      {
+        "target": "levée",
+        "note": "Dans se lever, le pronom réfléchi est COD : accord avec elle."
+      },
+      {
+        "target": "oiseaux",
+        "note": "Oiseau prend x au pluriel."
+      }
+    ]
+  },
+  {
+    "id": "t01",
+    "level": 3,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accords et mots invariables",
+    "text": "Ce matin, les élèves arrivent dans la cour de l’école. Un léger brouillard couvre encore les arbres. Près du portail, les maîtresses accueillent les enfants avec le sourire. Aussitôt, chacun rejoint sa classe, ouvre son cahier et prépare soigneusement son matériel pour commencer une nouvelle journée.",
+    "hint": "Repère les sujets pluriels et les adverbes.",
+    "rules": [
+      {
+        "target": "arrivent",
+        "note": "Les élèves est le sujet pluriel."
+      },
+      {
+        "target": "brouillard",
+        "note": "Brouillard s’écrit avec ill et d muet."
+      },
+      {
+        "target": "accueillent",
+        "note": "Les maîtresses est le sujet pluriel ; accueillir s’écrit avec ueil."
+      },
+      {
+        "target": "Aussitôt",
+        "note": "Adverbe invariable : ss et ô."
+      },
+      {
+        "target": "soigneusement",
+        "note": "Cet adverbe est formé sur soigneuse et reste invariable."
+      },
+      {
+        "target": "matériel",
+        "note": "Matériel prend é."
+      }
+    ],
+    "title": "Une rentrée en douceur"
+  },
+  {
+    "id": "t02",
+    "level": 3,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Accords et pluriels",
+    "text": "Au printemps, notre classe visite un jardin rempli de fleurs. Des papillons multicolores volent au-dessus des allées. Les enfants observent les abeilles sans faire de bruit. Ils ont découvert des plantes étranges et dessiné leurs feuilles. Avant de partir, chacun remercie le jardinier pour ses précieux conseils.",
+    "hint": "Observe les groupes nominaux et les verbes au pluriel.",
+    "rules": [
+      {
+        "target": "printemps",
+        "note": "Printemps contient p et s muets."
+      },
+      {
+        "target": "multicolores",
+        "note": "Multicolores s’accorde avec papillons."
+      },
+      {
+        "target": "volent",
+        "note": "Les papillons est le sujet pluriel."
+      },
+      {
+        "target": "au-dessus",
+        "note": "Au-dessus s’écrit avec un trait d’union."
+      },
+      {
+        "target": "abeilles",
+        "note": "Abeille prend ill et s ici."
+      },
+      {
+        "target": "découvert",
+        "note": "Avec avoir et un COD placé après, pas d’accord."
+      },
+      {
+        "target": "dessiné",
+        "note": "Même règle avec avoir ; dessiné prend ss."
+      },
+      {
+        "target": "précieux",
+        "note": "Précieux s’accorde avec conseils et se termine par x."
+      }
+    ],
+    "title": "Le jardin des découvertes"
+  },
+  {
+    "id": "t03",
+    "level": 3,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Participes passés",
+    "text": "Hier, une pluie abondante est tombée sur notre quartier. Les chemins sont devenus glissants et les feuilles mouillées brillent au soleil. Malgré le froid, des enfants courageux sont sortis pour aider leurs voisins. Ils ont déplacé quelques branches et nettoyé les petites flaques qui bloquaient le passage.",
+    "hint": "Distingue les participes employés avec être et avec avoir.",
+    "rules": [
+      {
+        "target": "tombée",
+        "note": "Avec être, accord avec pluie, féminin singulier."
+      },
+      {
+        "target": "devenus",
+        "note": "Avec être, accord avec chemins, masculin pluriel."
+      },
+      {
+        "target": "mouillées",
+        "note": "L’adjectif s’accorde avec feuilles, féminin pluriel."
+      },
+      {
+        "target": "sortis",
+        "note": "Avec être, accord avec enfants."
+      },
+      {
+        "target": "déplacé",
+        "note": "Avec avoir, COD après : pas d’accord."
+      },
+      {
+        "target": "nettoyé",
+        "note": "Avec avoir, COD après : pas d’accord."
+      },
+      {
+        "target": "bloquaient",
+        "note": "Le sujet qui reprend flaques : imparfait pluriel."
+      }
+    ],
+    "title": "Après la pluie"
+  },
+  {
+    "id": "t04",
+    "level": 3,
+    "grades": [
+      6
+    ],
+    "category": "Sujet inversé et participes",
+    "text": "Dans la bibliothèque se trouvent de nombreux ouvrages. Les histoires que nous avons lues racontent des aventures merveilleuses. Ma camarade a choisi un livre sur les animaux marins. Quant à moi, je préfère les récits mystérieux. Les garçons sont repartis heureux, avec de nouvelles idées et une grande envie de lire.",
+    "hint": "Repère les sujets inversés et les COD placés avant le verbe.",
+    "rules": [
+      {
+        "target": "bibliothèque",
+        "note": "Bibliothèque s’écrit avec th et è."
+      },
+      {
+        "target": "trouvent",
+        "note": "Le sujet de nombreux ouvrages suit le verbe : -ent."
+      },
+      {
+        "target": "lues",
+        "note": "Que reprend histoires, COD féminin pluriel placé avant avoir : lues."
+      },
+      {
+        "target": "merveilleuses",
+        "note": "Accord avec aventures."
+      },
+      {
+        "target": "choisi",
+        "note": "Avec avoir, COD après : pas d’accord."
+      },
+      {
+        "target": "Quant",
+        "note": "Quant à s’écrit avec t."
+      },
+      {
+        "target": "repartis",
+        "note": "Avec être, le participe passé s’accorde avec les garçons, masculin pluriel."
+      }
+    ],
+    "title": "Le plaisir de lire"
+  },
+  {
+    "id": "t05",
+    "level": 3,
+    "grades": [
+      6
+    ],
+    "category": "Couleurs et accords complexes",
+    "text": "Pour le concours, les élèves ont préparé des affiches originales. Certaines étaient décorées de fleurs roses, d’autres de feuilles orange. Au milieu de la salle brillaient deux lampes bleu clair. Les affiches que le jury a choisies seront exposées demain. Néanmoins, tous les participants recevront un encouragement pour leurs efforts.",
+    "hint": "Vérifie les adjectifs de couleur et la place du COD.",
+    "rules": [
+      {
+        "target": "originales",
+        "note": "Accord avec affiches, féminin pluriel."
+      },
+      {
+        "target": "décorées",
+        "note": "Accord avec certaines, qui reprend affiches."
+      },
+      {
+        "target": "roses",
+        "note": "Rose fait exception aux noms de couleur invariables : accord."
+      },
+      {
+        "target": "orange",
+        "note": "Orange reste invariable."
+      },
+      {
+        "target": "brillaient",
+        "note": "Sujet inversé deux lampes : imparfait pluriel."
+      },
+      {
+        "target": "bleu",
+        "note": "Bleu clair est invariable."
+      },
+      {
+        "target": "clair",
+        "note": "Bleu clair est invariable."
+      },
+      {
+        "target": "choisies",
+        "note": "Que reprend affiches, COD placé avant avoir : accord."
+      },
+      {
+        "target": "exposées",
+        "note": "Avec être, accord avec affiches."
+      },
+      {
+        "target": "Néanmoins",
+        "note": "É et s muet."
+      }
+    ],
+    "title": "Le concours des affiches"
+  },
+  {
+    "id": "t06",
+    "level": 3,
+    "grades": [
+      5,
+      6
+    ],
+    "category": "Lettres muettes et accords",
+    "text": "Au lever du soleil, nous avons marché longtemps près de la rivière. Une légère brise faisait trembler les roseaux. Soudain, deux hérons se sont envolés au-dessus de l’eau. Notre guide nous a expliqué pourquoi ces oiseaux restent immobiles lorsqu’ils cherchent leur nourriture. Nous avons écouté attentivement ses conseils.",
+    "hint": "Repère les mots invariables, les pluriels et les verbes.",
+    "rules": [
+      {
+        "target": "longtemps",
+        "note": "G, p et s sont muets."
+      },
+      {
+        "target": "roseaux",
+        "note": "Roseau prend x au pluriel."
+      },
+      {
+        "target": "hérons",
+        "note": "Héron prend h et é, puis s au pluriel."
+      },
+      {
+        "target": "envolés",
+        "note": "S’envoler : accord du participe avec hérons."
+      },
+      {
+        "target": "au-dessus",
+        "note": "Trait d’union."
+      },
+      {
+        "target": "expliqué",
+        "note": "Le COD suit le verbe : pas d’accord."
+      },
+      {
+        "target": "restent",
+        "note": "Ces oiseaux est le sujet pluriel."
+      },
+      {
+        "target": "nourriture",
+        "note": "Deux r comme dans nourrir."
+      },
+      {
+        "target": "attentivement",
+        "note": "Adverbe invariable formé sur attentive."
+      }
+    ],
+    "title": "Au bord de la rivière"
+  }
+]

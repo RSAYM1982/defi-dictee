@@ -1,0 +1,6 @@
+// Change CACHE when releasing a new version of the interface.
+const CACHE='defi-dictee-allaymoune-v1';const ASSETS=['./','./index.html','./style.css','./app.js','./corpus.json','./manifest.webmanifest','./logo.png','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('defi-dictee-allaymoune-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+// Network-first for updates (especially corpus.json); cached files on loss of connection.
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;e.respondWith(fetch(e.request).then(async r=>{if(r.ok){let c=await caches.open(CACHE);await c.put(e.request,r.clone());if(e.request.mode==='navigate')await c.put('./index.html',r.clone())}return r}).catch(async()=>{let cached=await caches.match(e.request);if(cached)return cached;if(e.request.mode==='navigate')return (await caches.match('./index.html'))||Response.error();return Response.error()}))});
